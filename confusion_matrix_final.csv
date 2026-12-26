@@ -1,0 +1,7 @@
+Actual,BruteForce,HTTPFlood,Normal,PortScan,SQL Injection,Unknown
+BruteForce,122,1,0,0,0,0
+HTTPFlood,0,152,1,1,0,0
+Normal,0,0,30,0,0,0
+PortScan,0,0,1,201,0,0
+SQL Injection,0,0,0,0,16,0
+Unknown,0,0,0,0,0,19

@@ -1,0 +1,8 @@
+Item,Value,Note
+Dataset Rows,2722,Jumlah baris dataset sumber.
+Ground Truth Sessions,1910,Dikelompokkan berdasarkan Experiment_ID dan Flow_Key.
+Hybrid Union Rows,2722,Jumlah baris data Hybrid.
+Ground Truth Matched,2722,Berhasil dicocokkan berdasarkan dua kunci.
+Ground Truth Unmatched,0,Belum menemukan pasangan Ground Truth.
+Snort Alert Rows,228,Baris dengan pasangan alert Snort.
+No Snort Alert Rows,2494,Tidak otomatis berarti Normal.
